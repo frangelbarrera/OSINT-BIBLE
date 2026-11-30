@@ -771,6 +771,7 @@ Following the withdrawal of Russian troops from Bucha (Ukraine) in March 2022, i
 | OSV | OSV | `https://osv.dev` |
 | Coalition ESS | Coalition ESS | `https://ess.coalitioninc.com` |
 | WHOIS & Domain History | WhoisFreaks | `https://whoisfreaks.com` |
+| Expiring & Dropping Domains | PendingDelete.net | `https://pendingdelete.net` |
 | IP Geolocation & Threat Intel | ipgeolocation.io | `https://ipgeolocation.io` |
 
 ### 7.1 Google Dorks – Domains
