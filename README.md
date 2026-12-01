@@ -525,7 +525,7 @@ python3 gitgot.py -q "ORGNAME"
 11. **telegram-history-dump** - Link: [telegram-history-dump](https://github.com/tvdstaaij/telegram-history-dump) - Description: A Python script to dump the history of a Telegram chat into a SQLite database.
 12. **Telegram-osint-lib** - Link: [Telegram-osint-lib](https://github.com/Postuf/telegram-osint-lib) - Description: A Python library for performing open-source intelligence (OSINT) on Telegram.
 13. **Telegram Scraper** - Link: [Telegram Scraper](https://github.com/th3unkn0n/TeleGram-Scraper) - Description: A powerful Telegram scraping tool for extracting user information and media.
-14. **Telemoon** - Link: [Telemoon](https://telemoon.app) - Description: Free Telegram channel statistics without login: subscriber history, views per post, mentions between channels, ad analytics, full-text search across posts, a bot catalog with monthly users and ads, and an MCP server for AI assistants.
+14. **Telemoon** - Link: [Telemoon](https://telemoon.app) - Description: Free Telegram channel statistics without login: subscriber history, views per post, mentions between channels, ad analytics, full-text search across posts and a bot catalog with monthly users and ads. A remote MCP server for AI assistants is available with a free account.
 15. **Tgram.io** - Link: [Tgram.io](https://tgram.io) - Description: A platform to explore and search for Telegram channels, groups, and bots.
 16. **Tgstat.com** - Link: [Tgstat.com](https://tgstat.com) - Description: A comprehensive platform for analyzing and tracking Telegram channels and groups.
 17. **Tgstat RU** - Link: [Tgstat RU](https://tgstat.ru) - Description: A Russian platform for analyzing and monitoring Telegram channels and groups.
