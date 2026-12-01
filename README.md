@@ -1062,6 +1062,7 @@ def check_email_accounts(email):
 | **Intelligence X** | Dark web + breaches | https://intelx.io | Freemium |
 | **h8mail** | Local breach search | GitHub | Free |
 | **Hudson Rock** | Infostealer intelligence | https://www.hudsonrock.com/threat-intelligence-cybercrime-tools | Free |
+| **Dark Radar** | Infostealer leak search and free API | https://investigation.darkradar.com/investigate | Freemium |
 | **LeakRadar** | Stealer-log and breach intelligence service; coverage varies | https://leakradar.io | Freemium |
 | **CheckLeaked** | Real-time email/username/phone/password search | https://checkleaked.cc | Freemium |
 
