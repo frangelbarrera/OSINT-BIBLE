@@ -563,6 +563,7 @@ python3 gitgot.py -q "ORGNAME"
 3. **TikTok Video Downloader** - Link: [TikTok Video Downloader](https://ssstik.io/en-1) - Description: ssstiktok is a free TikTok video downloader without watermark tool that helps you download TikTok videos without watermark (Musically) online.
 4. **Exolyt** - Link: [exolyt](https://exolyt.com/) - Description: The best tool for TikTok analytics & insights.
 5. **TKMetrics** - Link: [TKMetrics](https://tkmetrics.com/) - Description: TikTok creator analytics from public profiles: free stats reports with followers, engagement rate and plays for the creators it has analysed, follower and video counts for other creators in its database (the search asks for an email), and an influencer finder ranked by typical views on recent videos (filters and CSV export are paid).
+6. **AI Comment Exporter** - Link: [AI Comment Exporter](https://aicommentexporter.com/tiktok-comment-exporter/) - Description: Paste a public TikTok video link to read, search and filter comments; the current free allowance and export formats are subject to change.
 
 ---
 
