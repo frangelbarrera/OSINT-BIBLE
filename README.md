@@ -1,4 +1,4 @@
-﻿# 🕵️‍♂️ OSINT Bible 2026
+# 🕵️‍♂️ OSINT Bible 2026
 > Compilation, procedures, tools and ethics for open source research
 [Link audit](audit/latest.md)
 [Command-line utilities](scripts/README.md) · [Link audit details](audit/latest.md)
@@ -1062,7 +1062,7 @@ def check_email_accounts(email):
 | **Intelligence X** | Dark web + breaches | https://intelx.io | Freemium |
 | **h8mail** | Local breach search | GitHub | Free |
 | **Hudson Rock** | Infostealer intelligence | https://www.hudsonrock.com/threat-intelligence-cybercrime-tools | Free |
-| **Dark Radar** | Infostealer leak search and free API | https://investigation.darkradar.com/investigate | Freemium |
+| **Dark Radar** | Infostealer and data-breach investigation service | https://investigation.darkradar.com/investigate | Freemium |
 | **LeakRadar** | Stealer-log and breach intelligence service; coverage varies | https://leakradar.io | Freemium |
 | **CheckLeaked** | Real-time email/username/phone/password search | https://checkleaked.cc | Freemium |
 
