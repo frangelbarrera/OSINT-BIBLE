@@ -585,6 +585,7 @@ exiftool -all= foto_sanitizada.jpg
 - [WiGLE](https://wigle.net) → geolocated WiFi database
 - [OpenCelliD](https://www.opencellid.org) → cell towers
 - [Broadcastify](https://www.broadcastify.com) → police audio
+- [H1DR4 Public Incident Map](https://h1dr4.dev/map) → browse reported incidents on a public map with approximate locations and source-linked case timelines; verify incident details independently
 - [AviationStack](https://aviationstack.com) → aviation API
 - [Labs TIB Geoestimation](https://labs.tib.eu/geoestimation) → geographic estimation
 - [Picarta](https://picarta.ai) → photo location prediction
