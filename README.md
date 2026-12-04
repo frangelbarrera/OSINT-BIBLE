@@ -1,4 +1,4 @@
-﻿# 🕵️‍♂️ OSINT Bible 2026
+# 🕵️‍♂️ OSINT Bible 2026
 > Compilation, procedures, tools and ethics for open source research
 
 ## ⚠️ Ethical Disclaimer
@@ -966,7 +966,7 @@ status: draft # draft | reviewed | delivered
 | **OSINT by PimEyes** | Pro version for professionals | https://osint.pimeyes.com | Paid |
 | **FaceCheck.ID** | Search in social networks | https://facecheck.id | Freemium |
 | **Clearview AI** | Police facial recognition | (Requires authorization) | Professional |
-| **Face2social** | Profile-picture search on public Instagram, Facebook, TikTok and X accounts | https://face2social.com | Freemium |
+| **Face2social** | Facial-image search for possible profiles on public Instagram, Facebook, TikTok, LinkedIn and X accounts; results require independent verification | https://face2social.com | Freemium |
 
 **Usage methodology:**
 1. Capture high-quality image
