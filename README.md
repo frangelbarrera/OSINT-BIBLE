@@ -1,4 +1,4 @@
-﻿# 🕵️‍♂️ OSINT Bible 2026
+# 🕵️‍♂️ OSINT Bible 2026
 > Compilation, procedures, tools and ethics for open source research
 [Link audit](audit/latest.md)
 [Command-line utilities](scripts/README.md) · [Link audit details](audit/latest.md)
@@ -663,7 +663,7 @@ exiftool -all= foto_sanitizada.jpg
 | yt-dlp | https://github.com/yt-dlp/yt-dlp | Video download |
 | GeoConfirmed | https://geoconfirmed.org | Collaborative geolocation |
 | Video Reverse Search | https://videoreversesearch.com/ | Search selected video frames for matching public pages; compare platform dates as leads, not proof of origin |
-| GetYouTubeTranscript | https://getyoutubetranscript.com | YouTube captions as timestamped text (any caption language the video has), to search what was said and cite the second it was said; reads existing captions only |
+| GetYouTubeTranscript | https://getyoutubetranscript.com | YouTube captions as timestamped text in available caption languages, to search what was said and cite the relevant timestamp; reads existing captions only |
 
 #### 6.4.4 Real Case — Bellingcat Bucha 2022
 
