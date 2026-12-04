@@ -24,25 +24,6 @@
       "readme_section": "26-all-in-one-frameworks"
     },
     {
-      "id": "osint-for-countries",
-      "name": "OSINT for Countries",
-      "url": "https://github.com/OSINT-for-countries",
-      "category": "datasets",
-      "type": "dataset",
-      "license": "open-source",
-      "cost": "free",
-      "opensource": true,
-      "purpose": "Community-maintained per-country OSINT links.",
-      "tags": [
-        "country",
-        "directory"
-      ],
-      "status": "verified",
-      "verified_on": "2026-09-30",
-      "description": "Community-maintained country-by-country OSINT references (193 UN members).",
-      "region": "GLOBAL"
-    },
-    {
       "id": "cybdetective-osintmap",
       "name": "OSINT Map (Cyb Detective)",
       "url": "https://cybdetective.com/osintmap/",
