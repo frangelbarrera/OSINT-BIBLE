@@ -1,4 +1,4 @@
-﻿# 🕵️‍♂️ OSINT Bible 2026
+# 🕵️‍♂️ OSINT Bible 2026
 > Compilation, procedures, tools and ethics for open source research
 [Link audit](audit/latest.md)
 [Command-line utilities](scripts/README.md) · [Link audit details](audit/latest.md)
@@ -1850,6 +1850,7 @@ cd osint-agent-skills
 | Tor Project | https://www.torproject.org | Network anonymity |
 | Snowflake | https://snowflake.torproject.org | WebRTC pluggable transport |
 | obfs4 bridges | https://bridges.torproject.org | Anti-censorship Tor bridges |
+| anon.li | https://anon.li | Email aliases that forward to your real inbox, so each research account can use its own address. |
 
 ---
 
