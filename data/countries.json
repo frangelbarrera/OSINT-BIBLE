@@ -361,53 +361,61 @@
       "name": "Netherlands",
       "region": "Western Europe",
       "file": "netherlands.md",
-      "last_reviewed": null,
-      "exists": false,
+      "last_reviewed": "2026-12-05",
+      "exists": true,
       "sources": {
         "government": [
           {
-            "name": "KVK Handelsregister (business register)",
-            "url": "https://www.kvk.nl/en/",
+            "name": "KVK Business Register",
+            "url": "https://www.kvk.nl/en/search/",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05"
           },
           {
-            "name": "Rechtspraak.nl (court decisions)",
-            "url": "https://www.rechtspraak.nl",
+            "name": "Rechtspraak",
+            "url": "https://uitspraken.rechtspraak.nl/",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05",
+            "note": "Selective published decisions; natural persons are commonly pseudonymized"
           },
           {
-            "name": "Overheid.nl (official publications)",
-            "url": "https://www.overheid.nl",
+            "name": "Kadaster",
+            "url": "https://www.kadaster.nl/",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05",
+            "note": "Detailed products may require payment or an account"
           },
           {
-            "name": "CBS Open Data (statistics)",
-            "url": "https://opendata.cbs.nl",
+            "name": "TenderNed",
+            "url": "https://www.tenderned.nl/",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05"
           },
           {
-            "name": "DNB (central bank)",
-            "url": "https://www.dnb.nl",
+            "name": "CBS Open Data",
+            "url": "https://opendata.cbs.nl/",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05"
           },
           {
-            "name": "Dutch Data Protection Authority",
-            "url": "https://www.autoriteitpersoonsgegevens.nl",
+            "name": "AFM",
+            "url": "https://www.afm.nl/en",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05"
           }
         ],
         "press": [
           {
             "name": "Follow the Money (investigative)",
-            "url": "https://www.ftm.nl",
+            "url": "https://www.ftm.nl/",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05"
+          },
+          {
+            "name": "Nieuwscheckers (fact-checking)",
+            "url": "https://nieuwscheckers.nl/",
+            "status": "ok",
+            "verified_on": "2026-12-05"
           }
         ]
       }
@@ -417,47 +425,68 @@
       "name": "Belgium",
       "region": "Western Europe",
       "file": "belgium.md",
-      "last_reviewed": null,
-      "exists": false,
+      "last_reviewed": "2026-12-05",
+      "exists": true,
       "sources": {
         "government": [
           {
-            "name": "Belgian Official Gazette (Moniteur belge)",
-            "url": "https://www.ejustice.just.fgov.be",
-            "status": "ok",
-            "verified_on": "2026-09-30"
-          },
-          {
-            "name": "KBO/BCE Public Search (company register)",
+            "name": "CBE/KBO Public Search",
             "url": "https://kbopub.economie.fgov.be/kbopub/zoeknummerform.html?lang=en",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05",
+            "note": "English interface is an unofficial translation"
           },
           {
-            "name": "National Bank of Belgium",
-            "url": "https://www.nbb.be",
+            "name": "Public Procurement Belgium",
+            "url": "https://www.publicprocurement.be/",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05"
           },
           {
-            "name": "Statbel (statistics)",
-            "url": "https://statbel.fgov.be",
+            "name": "Statbel Open Data",
+            "url": "https://statbel.fgov.be/en/open-data",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05"
           },
           {
-            "name": "Belgian Data Protection Authority",
-            "url": "https://www.gegevensbeschermingsautoriteit.be",
+            "name": "FPS Finance property datasets",
+            "url": "https://finance.belgium.be/en/experts-partners/open-data-patrimony/datasets/statistical",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05",
+            "note": "Statistical and aggregate property datasets"
+          },
+          {
+            "name": "FSMA Data Portal",
+            "url": "https://www.fsma.be/en/data-portal",
+            "status": "ok",
+            "verified_on": "2026-12-05"
+          },
+          {
+            "name": "Belgian Treasury sanctions",
+            "url": "https://finance.belgium.be/en/about_fps/structure_and_services/general_administrations/treasury/financial-sanctions/national",
+            "status": "ok",
+            "verified_on": "2026-12-05"
+          },
+          {
+            "name": "Belgian UBO register",
+            "url": "https://finance.belgium.be/en/E-services/register-beneficial-owners",
+            "status": "blocked",
+            "verified_on": "2026-12-05",
+            "note": "Official page; CAPTCHA/authentication and legitimate-interest restrictions may limit automated or public access"
           }
         ],
         "press": [
           {
             "name": "Apache (investigative)",
-            "url": "https://www.apache.be",
+            "url": "https://apache.be/",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05"
+          },
+          {
+            "name": "De Tijd (business press)",
+            "url": "https://www.tijd.be/",
+            "status": "ok",
+            "verified_on": "2026-12-05"
           }
         ]
       }
@@ -530,40 +559,61 @@
       "name": "Ireland",
       "region": "Western Europe",
       "file": "ireland.md",
-      "last_reviewed": null,
-      "exists": false,
+      "last_reviewed": "2026-12-05",
+      "exists": true,
       "sources": {
         "government": [
           {
-            "name": "Companies Registration Office (CRO)",
-            "url": "https://www.cro.ie",
-            "status": "blocked",
-            "verified_on": "2026-09-30",
-            "note": "BLOCKED-403 — live in browser"
+            "name": "Companies Registration Office",
+            "url": "https://cro.ie/",
+            "status": "ok",
+            "verified_on": "2026-12-05",
+            "note": "Document retrieval and some searches may require payment or an account"
           },
           {
             "name": "Courts Service",
-            "url": "https://www.courts.ie",
+            "url": "https://www.courts.ie/",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05"
+          },
+          {
+            "name": "LandDirect",
+            "url": "https://www.landdirect.ie/",
+            "status": "ok",
+            "verified_on": "2026-12-05",
+            "note": "Payment and terms apply; automated collection is restricted"
+          },
+          {
+            "name": "eTenders",
+            "url": "https://www.etenders.gov.ie/",
+            "status": "ok",
+            "verified_on": "2026-12-05"
           },
           {
             "name": "Central Statistics Office",
-            "url": "https://www.cso.ie",
+            "url": "https://www.cso.ie/",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05"
           },
           {
-            "name": "An Garda Síochána",
-            "url": "https://www.garda.ie",
+            "name": "Central Bank Registers",
+            "url": "https://registers.centralbank.ie/",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05"
+          }
+        ],
+        "press": [
+          {
+            "name": "The Journal FactCheck",
+            "url": "https://www.thejournal.ie/the-journal-factcheck/",
+            "status": "ok",
+            "verified_on": "2026-12-05"
           },
           {
-            "name": "data.gov.ie",
-            "url": "https://data.gov.ie",
+            "name": "RTÉ Investigates",
+            "url": "https://www.rte.ie/news/investigations-unit/",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05"
           }
         ]
       }
@@ -976,33 +1026,66 @@
       "name": "Singapore",
       "region": "Asia-Pacific",
       "file": "singapore.md",
-      "last_reviewed": null,
-      "exists": false,
+      "last_reviewed": "2026-12-05",
+      "exists": true,
       "sources": {
         "government": [
           {
-            "name": "Bizfile+ (ACRA registry)",
+            "name": "Bizfile (ACRA)",
             "url": "https://www.bizfile.gov.sg/",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05",
+            "note": "Detailed products may require payment or an account"
           },
           {
-            "name": "Monetary Authority of Singapore",
-            "url": "https://www.mas.gov.sg",
+            "name": "Singapore Judiciary",
+            "url": "https://www.judiciary.gov.sg/judgments",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05"
           },
           {
-            "name": "Judiciary of Singapore",
-            "url": "https://www.judiciary.gov.sg",
+            "name": "GeBIZ",
+            "url": "https://www.gebiz.gov.sg/",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05"
           },
           {
             "name": "data.gov.sg",
-            "url": "https://data.gov.sg",
+            "url": "https://data.gov.sg/",
             "status": "ok",
-            "verified_on": "2026-09-30"
+            "verified_on": "2026-12-05"
+          },
+          {
+            "name": "MAS Financial Institutions Directory",
+            "url": "https://eservices.mas.gov.sg/fid",
+            "status": "ok",
+            "verified_on": "2026-12-05"
+          },
+          {
+            "name": "Singapore Land Authority",
+            "url": "https://www.sla.gov.sg/regulatory/property-ownership/sla-land-titles-registry/",
+            "status": "ok",
+            "verified_on": "2026-12-05"
+          }
+        ],
+        "press": [
+          {
+            "name": "International Consortium of Investigative Journalists",
+            "url": "https://www.icij.org/",
+            "status": "ok",
+            "verified_on": "2026-12-05"
+          },
+          {
+            "name": "Organized Crime and Corruption Reporting Project",
+            "url": "https://www.occrp.org/en/",
+            "status": "ok",
+            "verified_on": "2026-12-05"
+          },
+          {
+            "name": "Reuters Asia-Pacific",
+            "url": "https://www.reuters.com/world/asia-pacific/",
+            "status": "ok",
+            "verified_on": "2026-12-05"
           }
         ]
       }

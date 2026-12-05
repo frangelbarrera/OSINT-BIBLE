@@ -395,20 +395,6 @@ sources:
     notes: 403 to automated clients.
     readme_section: sources:regional
 
-  - id: osint-for-countries-egypt
-    name: OSINT in Egypt (community collection)
-    url: https://github.com/OSINT-for-countries/OSINT_in_Egypt
-    category: regional
-    country: "EG"
-    region: Africa
-    purpose: Community-maintained Egypt-specific registry, legal and open-source resource list.
-    cost: free
-    language: [en, ar]
-    tags: [egypt, registry, github]
-    verified: "2026-09-30"
-    status: ok
-    readme_section: sources:regional
-
   - id: osint-tools-emirates
     name: OSINT Tools — Emirates
     url: https://github.com/paulpogoda/OSINT-Tools-Emirates

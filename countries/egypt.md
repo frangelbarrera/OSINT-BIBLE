@@ -80,8 +80,6 @@ is fetched and confirmed.**
 - **[Open Ownership map](https://www.openownership.org/en/map/)** — check the
   current status of an Egyptian beneficial-ownership register on the live map
   before asserting it.
-- **[OSINT for Countries — Egypt](https://github.com/OSINT-for-countries)** —
-  community index; use as a lead generator, verify each link independently.
 
 #### Ultimate Beneficial Ownership (UBO) Sources
 

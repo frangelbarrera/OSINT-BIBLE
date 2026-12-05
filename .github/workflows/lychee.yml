@@ -41,8 +41,27 @@ jobs:
           output: ./lychee/report.md
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Create issue for broken links
+      - name: Check for an existing open broken-link issue
+        id: existing-issue
         if: steps.lychee.outputs.exit_code != 0
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const { data: issues } = await github.rest.issues.listForRepo({
+              owner,
+              repo,
+              state: 'open',
+              labels: 'broken-links',
+              per_page: 100
+            });
+            const exists = issues.some(issue =>
+              !issue.pull_request && issue.title === 'Broken links found in README'
+            );
+            core.setOutput('exists', exists ? 'true' : 'false');
+
+      - name: Create issue for broken links
+        if: steps.lychee.outputs.exit_code != 0 && steps.existing-issue.outputs.exists != 'true'
         uses: peter-evans/create-issue-from-file@v5
         with:
           title: Broken links found in README
