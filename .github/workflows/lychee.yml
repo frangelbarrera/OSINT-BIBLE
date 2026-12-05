@@ -43,7 +43,7 @@ jobs:
 
       - name: Check for an existing open broken-link issue
         id: existing-issue
-        if: steps.lychee.outputs.exit_code != 0
+        if: steps.lychee.outputs.exit_code != 0 && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
         uses: actions/github-script@v7
         with:
           script: |
@@ -61,7 +61,7 @@ jobs:
             core.setOutput('exists', exists ? 'true' : 'false');
 
       - name: Create issue for broken links
-        if: steps.lychee.outputs.exit_code != 0 && steps.existing-issue.outputs.exists != 'true'
+        if: steps.lychee.outputs.exit_code != 0 && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && steps.existing-issue.outputs.exists != 'true'
         uses: peter-evans/create-issue-from-file@v5
         with:
           title: Broken links found in README
