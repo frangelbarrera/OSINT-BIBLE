@@ -1,63 +1,45 @@
 # Country OSINT Index
 
-This directory contains the country and regional research formerly embedded in the main README. Each file keeps the seven-category structure used by the collection and records the last review date at the top.
+Browse the available country profiles using the regional buttons below. Each button links to a country file with the standard seven-section structure and its latest review date.
 
-## Regions
+> Only profiles with a verified file are shown as active buttons. Countries planned for future research remain tracked in [`data/countries.json`](../data/countries.json) and are not linked until their files exist.
+
+## Country profiles
 
 ### Americas
 
-- [United States](./united-states.md)
-- [Brazil](./brazil.md)
-- [Mexico](./mexico.md)
-- [Argentina](./argentina.md)
-- [Canada](./canada.md)
-- [Colombia](./colombia.md)
+<kbd><a href="./united-states.md">🇺🇸 United States</a></kbd> <kbd><a href="./brazil.md">🇧🇷 Brazil</a></kbd> <kbd><a href="./mexico.md">🇲🇽 Mexico</a></kbd> <kbd><a href="./argentina.md">🇦🇷 Argentina</a></kbd> <kbd><a href="./canada.md">🇨🇦 Canada</a></kbd> <kbd><a href="./colombia.md">🇨🇴 Colombia</a></kbd>
 
 ### Western Europe
 
-- [United Kingdom](./united-kingdom.md)
-- [Germany](./germany.md)
-- [France](./france.md)
-- [Spain](./spain.md)
-- [Italy](./italy.md)
-- [Poland](./poland.md)
+<kbd><a href="./united-kingdom.md">🇬🇧 United Kingdom</a></kbd> <kbd><a href="./germany.md">🇩🇪 Germany</a></kbd> <kbd><a href="./france.md">🇫🇷 France</a></kbd> <kbd><a href="./spain.md">🇪🇸 Spain</a></kbd> <kbd><a href="./italy.md">🇮🇹 Italy</a></kbd> <kbd><a href="./poland.md">🇵🇱 Poland</a></kbd> <kbd><a href="./netherlands.md">🇳🇱 Netherlands</a></kbd> <kbd><a href="./belgium.md">🇧🇪 Belgium</a></kbd> <kbd><a href="./ireland.md">🇮🇪 Ireland</a></kbd>
 
 ### Eastern Europe & Russia
 
-- [Russia](./russia.md)
-- [Ukraine](./ukraine.md)
+<kbd><a href="./russia.md">🇷🇺 Russia</a></kbd> <kbd><a href="./ukraine.md">🇺🇦 Ukraine</a></kbd>
 
 ### Asia-Pacific
 
-- [China](./china.md)
-- [Korea (North & South)](./korea-north-and-south.md)
-- [Japan](./japan.md)
-- [Indonesia](./indonesia.md)
+<kbd><a href="./china.md">🇨🇳 China</a></kbd> <kbd><a href="./korea-north-and-south.md">🇰🇵🇰🇷 Korea (North & South)</a></kbd> <kbd><a href="./japan.md">🇯🇵 Japan</a></kbd> <kbd><a href="./singapore.md">🇸🇬 Singapore</a></kbd> <kbd><a href="./indonesia.md">🇮🇩 Indonesia</a></kbd>
 
 ### Middle East
 
-- [Israel](./israel.md)
-- [Iran](./iran.md)
-- [Saudi Arabia](./saudi-arabia.md)
-- [Turkey](./turkey.md)
-- [Egypt](./egypt.md)
-- [United Arab Emirates](./united-arab-emirates.md)
+<kbd><a href="./israel.md">🇮🇱 Israel</a></kbd> <kbd><a href="./iran.md">🇮🇷 Iran</a></kbd> <kbd><a href="./saudi-arabia.md">🇸🇦 Saudi Arabia</a></kbd> <kbd><a href="./turkey.md">🇹🇷 Turkey</a></kbd> <kbd><a href="./egypt.md">🇪🇬 Egypt</a></kbd> <kbd><a href="./united-arab-emirates.md">🇦🇪 United Arab Emirates</a></kbd>
 
 ### South Asia
 
-- [India](./india.md)
+<kbd><a href="./india.md">🇮🇳 India</a></kbd>
 
 ### Africa
 
-- [Nigeria](./nigeria.md)
-- [South Africa](./south-africa.md)
+<kbd><a href="./south-africa.md">🇿🇦 South Africa</a></kbd> <kbd><a href="./nigeria.md">🇳🇬 Nigeria</a></kbd>
 
 ### Oceania
 
-- [Australia](./australia.md)
+<kbd><a href="./australia.md">🇦🇺 Australia</a></kbd>
 
-## Structure
+## Maintenance
 
-Use [`_TEMPLATE.md`](./_TEMPLATE.md) as the single source of truth for the seven standard categories. Country files should contain independently verified public-source material, current access notes and a review date. Do not copy restricted text from external sites; link and attribute sources instead.
+Use [`_TEMPLATE.md`](./_TEMPLATE.md) as the single source of truth for the seven standard categories. Country files should contain independently verified public-source material, current access notes and a review date. Availability can vary by date, network, WAF policy and geography.
 
-The main README keeps a compact regional hub at [`README.md`](../README.md#46-regional-osint).
+The main README links back to this regional catalog from [Section 46](../README.md#46-regional-osint).
