@@ -208,6 +208,7 @@ graph TD
 - [Broadcastify](https://www.broadcastify.com) → police audio
 - [OpenCelliD](https://www.opencellid.org) → cell tower database
 - [AviationStack](https://aviationstack.com) → aviation API
+- [SkyLink API](https://skylinkapi.com) → aviation data API (ADS-B, flight status, NOTAMs)
 - [DocumentCloud](https://www.documentcloud.org/documents/) → document management
 - [IDRW](https://idrw.org) → Indian defense
 - [XFE](https://exchange.xforce.ibmcloud.com) → X-Force exchange
