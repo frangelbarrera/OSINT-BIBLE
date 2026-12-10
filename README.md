@@ -668,6 +668,7 @@ exiftool -all= foto_sanitizada.jpg
 | GeoConfirmed | https://geoconfirmed.org | Collaborative geolocation |
 | Video Reverse Search | https://videoreversesearch.com/ | Search selected video frames for matching public pages; compare platform dates as leads, not proof of origin |
 | GetYouTubeTranscript | https://getyoutubetranscript.com | YouTube captions as timestamped text in available caption languages, to search what was said and cite the relevant timestamp; reads existing captions only |
+| Max Intel Video Person Tracker | https://maxintel.org/video-person-tracker.html | Groups the people in a local video by face and lists each one's appearances with clickable timestamps; runs in the browser, so the video is not uploaded |
 
 #### 6.4.4 Real Case — Bellingcat Bucha 2022
 
