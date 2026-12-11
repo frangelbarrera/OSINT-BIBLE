@@ -331,6 +331,7 @@ graph TD
 11. **InSpy** - Link: [InSpy](https://github.com/jobroche/InSpy) - Description: InSpy is a python based LinkedIn enumeration tool.
 12. **CrossLinked** - Link: [CrossLinked](https://github.com/m8sec/CrossLinked) - Description: CrossLinked is a LinkedIn enumeration tool that uses search engine scraping to collect valid employee names from an organization.
 13. **Hunter.io** - Link: [Hunter.io](https://hunter.io) - Description: Find and verify corporate email patterns; current access limits vary.
+14. **SocialTap** - Link: [SocialTap](https://socialtap.dev/apis/linkedin/?ref=oss-osint-bible) - Description: API for public LinkedIn profiles, company pages, employees, posts, comments and jobs as JSON, without a LinkedIn login; also covers TikTok, Instagram, YouTube, X, Reddit and Facebook. Pay as you go, with sign-up credits; prices can change.
 
 ### 5.4 Twitter/X
 1. **TweetDeck** - Link: [TweetDeck](https://tweetdeck.twitter.com/) - Description: Offers a more convenient Twitter experience by allowing you to view multiple timelines in one easy interface.
