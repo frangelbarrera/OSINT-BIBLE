@@ -577,6 +577,7 @@ exiftool -all= foto_sanitizada.jpg
 
 ### 6.2 Geolocate
 - [Google Earth Pro](https://earth.google.com) → temporal displacement
+- [Historic Aerial View](https://historicaerialview.com) → compare historic aerial photos and old satellite imagery by year
 - [Suncalc](https://suncalc.org) → shadow = time
 - [Overpass-turbo](https://overpass-turbo.eu) → POI within radius
 - [FlightAware](https://www.flightaware.com) → flight tracking
