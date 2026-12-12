@@ -148,7 +148,7 @@ graph TD
 - [WikiLeaks](https://wikileaks.org) → leaked documents
 - [Talos Reports](https://talosintelligence.com/vulnerability_reports) → vulnerability reports
 - [MalAPI](https://malapi.io) → malware APIs
-- [UserSearch](https://usersearch.org) → user search
+- [UserSearch](https://usersearch.com/) → user search
 - [SecureList](https://securelist.com) → Kaspersky blog
 - [SPLC Hate Map](https://www.splcenter.org/hate-map) → hate map
 - [ICSR](https://icsr.info) → radicalization studies
@@ -1209,7 +1209,7 @@ sudo systemctl restart piaware
 | **WhatsMyName** | Community-maintained username-site dataset; coverage changes over time | https://github.com/WebBreacher/WhatsMyName | Username search |
 | **Snoop** | Username search with a Russian/CIS emphasis; verify current site support | https://github.com/snooppr/snoop | Regional coverage |
 | **Blackbird** | Username search with report export | https://github.com/antoniaci/blackbird | Export |
-| **UserSearch** | Reverse username search; coverage and access change over time | https://usersearch.org | Username search |
+| **UserSearch** | Reverse username search; coverage and access change over time | https://usersearch.com/ | Username search |
 
 **Speed comparison:**
 ```bash
