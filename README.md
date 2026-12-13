@@ -590,6 +590,8 @@ exiftool -all= foto_sanitizada.jpg
 - [AviationStack](https://aviationstack.com) → aviation API
 - [Labs TIB Geoestimation](https://labs.tib.eu/geoestimation) → geographic estimation
 - [Picarta](https://picarta.ai) → photo location prediction
+- [TracePoint](https://kluter.github.io/TracePoint/) → camera position from a photo by ray intersection, runs locally in the browser
+- [ShadowFinder Web](https://kluter.github.io/ShadowFinder-Web/) → possible locations from the length of a shadow, browser port of Bellingcat's ShadowFinder
 - [Ventusky](https://www.ventusky.com) → weather maps
 - [Ukraine Live Cams](https://nagix.github.io/ukraine-livecams) → Ukraine cameras
 - [TWN](http://www.the-webcam-network.com) → webcam network
@@ -1176,6 +1178,7 @@ sudo systemctl restart piaware
 | **Reverse Image Search Anywhere** | Compare page images across Google Lens, Yandex, Bing and TinEye, including images without usable URLs | https://reverseimage.app/ | Browser extension / Web |
 | **FotoForensics** | ELA image analysis | https://fotoforensics.com | Web |
 | **Forensically** | Visual analysis suite | https://29a.ch/photo-forensics | Web |
+| **SiliconAperture** | Real-world size of an object, or its distance to the camera, from a single photo | https://kluter.github.io/SiliconAperture/ | Web |
 | **HyperVerge Deepfake Detector** | AI detection | https://hyperverge.co | API |
 | **Sensity AI** | Deepfakes detection | https://sensity.ai | Professional |
 | **Content Authenticity Initiative** | Origin verification | https://contentauthenticity.org | Standard |
