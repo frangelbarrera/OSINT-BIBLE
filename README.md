@@ -316,6 +316,7 @@ graph TD
 13. **IGDataHub** - Link: [IGDataHub](https://igdatahub.com/) - Description: Follower count history for the public Instagram accounts it tracks, built from repeated readings and shown as a growth chart on each profile report, plus engagement rate and top posts per profile and weekly follower-growth rankings. Coverage depends on publicly available Instagram data and the service's current accessibility. The free lookup and reports need no login; the full per-reading CSV export is paid.
 
 14. **Stories Download** - Link: [Stories Download](https://storiesdownload.com/) - Description: Instagram Story downloader for publicly accessible content; availability, login requirements and supported media can vary by platform and account status.
+15. **igtrackr** - Link: [igtrackr](https://igtrackr.com/) - Description: Analysis of public Instagram profiles (engagement rate, best posts, posting times). Requires a free account, limited to 1 profile analysis a day; paid Pro plan available.
 
 ### 5.3 LinkedIn
 1. **RecruitEm** - Link: [RecruitEm](https://recruitin.net/) - Description: Allows you to search social media profiles. It helps recruiters to create a Google boolean string that searches all public profiles.
