@@ -260,6 +260,7 @@ graph TD
 - [CachedView](https://cachedview.com) (Google + Archive.is)
 - [URLScan](https://urlscan.io) → capture + DOM + requests
 - [ScanMalware](https://scanmalware.com) → free URL scanner: captures screenshots, page HTML and requests during analysis; phishing/malware verdict with AI review; public scans searchable by domain, IP, ASN, JARM or favicon hash; public scans may expose submitted URLs and captured artifacts
+- [Scanify](https://scanify.to) → free link, file and IP checker: follows the redirect chain, checks domain age, the TLS certificate and brand look-alikes, and returns an allow, review or block verdict with reasons
 - [Ubikron](https://ubikron.com ) → AI-powered evidence collection & entity extraction
 - [TrueScreen Forensic Browser](https://truescreen.io/forensic-browser/) → certified capture of web pages and browsing sessions (macOS, Windows)
 - [CurlShot](https://curlshot.com/) → hosted screenshot service/API: full-page PNG/JPEG/WebP, PDF or scrolling video of a URL (the web tool can be used without an account; API requests require an access key; free plan includes 100 screenshots/month; not described by the provider as a certified forensic capture tool)
