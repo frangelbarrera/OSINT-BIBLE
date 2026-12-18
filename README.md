@@ -316,6 +316,7 @@ graph TD
 13. **IGDataHub** - Link: [IGDataHub](https://igdatahub.com/) - Description: Follower count history for the public Instagram accounts it tracks, built from repeated readings and shown as a growth chart on each profile report, plus engagement rate and top posts per profile and weekly follower-growth rankings. Coverage depends on publicly available Instagram data and the service's current accessibility. The free lookup and reports need no login; the full per-reading CSV export is paid.
 
 14. **Stories Download** - Link: [Stories Download](https://storiesdownload.com/) - Description: Instagram Story downloader for publicly accessible content; availability, login requirements and supported media can vary by platform and account status.
+15. **ScrapingRabbit Instagram Profile Viewer** - Link: [ScrapingRabbit Instagram Profile Viewer](https://scrapingrabbit.com/free-tools/instagram-profile-viewer) - Description: Free web tool that returns a public profile's follower and following counts, bio, bio links and verified status from a username or link, without logging in to Instagram.
 
 ### 5.3 LinkedIn
 1. **RecruitEm** - Link: [RecruitEm](https://recruitin.net/) - Description: Allows you to search social media profiles. It helps recruiters to create a Google boolean string that searches all public profiles.
@@ -534,6 +535,7 @@ python3 gitgot.py -q "ORGNAME"
 18. **TGScope Channel Creation Date** - Link: [TGScope Channel Creation Date](https://tgscope.io/tools/telegram-channel-creation-date) - Description: Estimates the period in which a Telegram channel or supergroup was created from its username, t.me link or numeric ID, based on the ID ranges Telegram assigned over time. The result is an approximate period, not an exact date ([method and validation](https://tgscope.io/rnd/telegram-channel-id-clock)).
 19. **TGScope Channel Network Checker** - Link: [TGScope Channel Network Checker](https://tgscope.io/tools/telegram-channel-network) - Description: Lists other public Telegram channels whose descriptions give the same advertising contact as a given channel. A shared contact indicates a common ad seller or agency, not confirmed ownership ([method](https://tgscope.io/rnd/telegram-channel-networks)).
 20. **TGScope Channel Audit** - Link: [TGScope Channel Audit](https://tgscope.io/tools/telegram-channel-audit) - Description: Compares a channel's average post views with its subscriber count and with channels of similar size, language and topic in the TGScope dataset. Figures are estimates from publicly visible view and subscriber counts ([method](https://tgscope.io/rnd/telegram-channel-reach)).
+21. **ScrapingRabbit Telegram Channel Viewer** - Link: [ScrapingRabbit Telegram Channel Viewer](https://scrapingrabbit.com/free-tools/telegram-channel-viewer) - Description: Free web tool that shows a public channel's subscriber count and 20 newest posts without the Telegram app, with CSV export.
 
 ### 5.12 Discord
 1. **DiscordOSINT** - Link: [DiscordOSINT](https://github.com/husseinmuhaisen/DiscordOSINT?tab=readme-ov-file#-discord-search-syntax-) - Description: This Repository Will contain useful resources to conduct research on Discord.
@@ -564,6 +566,7 @@ python3 gitgot.py -q "ORGNAME"
 4. **Exolyt** - Link: [exolyt](https://exolyt.com/) - Description: The best tool for TikTok analytics & insights.
 5. **TKMetrics** - Link: [TKMetrics](https://tkmetrics.com/) - Description: TikTok creator analytics from public profiles: free stats reports with followers, engagement rate and plays for the creators it has analysed, follower and video counts for other creators in its database (the search asks for an email), and an influencer finder ranked by typical views on recent videos (filters and CSV export are paid).
 6. **AI Comment Exporter** - Link: [AI Comment Exporter](https://aicommentexporter.com/tiktok-comment-exporter/) - Description: Paste a public TikTok video link to read, search and filter comments; the current free allowance and export formats are subject to change.
+7. **ScrapingRabbit TikTok Profile Viewer** - Link: [ScrapingRabbit TikTok Profile Viewer](https://scrapingrabbit.com/free-tools/tiktok-profile-viewer) - Description: Free web tool that returns a public TikTok profile's follower, following, like and video counts and bio from a username or link, without logging in to TikTok.
 
 ---
 
