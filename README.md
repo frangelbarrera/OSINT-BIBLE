@@ -1819,6 +1819,7 @@ cd osint-agent-skills
 | LibreWolf | https://librewolf.net | Hardened Firefox for privacy |
 | Whonix | https://www.whonix.org | Two-VM Tor workstation |
 | Spoof Me | https://spoof-me.com | Chrome/Firefox extension that sets user agent, language, timezone, screen and WebGL values per profile and lists the fingerprinting APIs a page calls |
+| Donut Browser | https://donutbrowser.com | Desktop browser that keeps each research identity in its own profile, with its own fingerprint, cookies and proxy or VPN |
 
 **Spoof Me: permissions, data and limitations:**
 - **Permissions.** Access to all sites, so it can rewrite request headers and page APIs before page scripts run. Also storage, privacy (WebRTC IP policy), browsingData (per-site reset button only), alarms and activeTab.
@@ -1826,6 +1827,12 @@ cd osint-agent-skills
 - **Limitations.** It does not change your IP address or geolocation, and fingerprinting tests may still detect overridden APIs.
 - **Not anonymity.** Fingerprint spoofing changes how the browser presents itself; it does not make you anonymous. Use it only within an authorized OPSEC workflow (37.2), not as a replacement for Tor, Mullvad Browser or Whonix.
 - **References.** Permissions: [Chrome Web Store](https://chromewebstore.google.com/detail/spoof-me/onbjkmhileedchimkcmieeiomipdljki), [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/spoof-me/permissions/). Also review the [privacy policy](https://spoof-me.com/privacy-policy) and the vendor-linked [security review](https://audits.blockhacks.io/audit/spoof-me-extension-for-privacy); neither establishes anonymity or complete security.
+
+**Donut Browser: data, source and limitations:**
+- **Data.** No account and no telemetry. Profiles, cookies and history stay on your computer. Sync is optional and end-to-end encrypted.
+- **Source.** The app is open source ([AGPL-3.0](https://github.com/donutbrowser/donutbrowser)). The Wayfern engine that sets the fingerprints is a closed-source Chromium fork.
+- **Limitations.** It does not change your IP address by itself: give each profile its own proxy or VPN (37.4). Before a profile starts, it checks that the timezone and language of the exit IP match the fingerprint (Rule 4 in 37.3).
+- **Not anonymity.** Separate profiles keep research identities apart (step 6 of 37.2). They do not make you anonymous and do not replace Tor, Mullvad Browser or Whonix.
 
 ### 37.2 Pre-Investigation OPSEC Workflow — 10 Steps
 
