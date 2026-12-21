@@ -1984,6 +1984,7 @@ site:amazonaws.com filetype:pdf "confidential"
 | Intelligence X | https://intelx.io | Dark web + breaches |
 | JustDeleteMe | https://justdeleteme.xyz | Direct deletion links for supported services |
 | JustGetMyData | https://justgetmydata.com | GDPR data request links |
+| f*ck data brokers | https://databrokers.dev/ | Free, local generator and tracker for data-broker deletion and opt-out requests |
 | Hudson Rock | https://www.hudsonrock.com/threat-intelligence-cybercrime-tools | Infostealer free lookup |
 
 ### 41.2 Self-Doxxing Audit Workflow — 6 Steps
