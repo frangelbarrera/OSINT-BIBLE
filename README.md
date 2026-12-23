@@ -1570,6 +1570,7 @@ site:*.*.target.com
 | **LeakCheck** | Real-time breach | https://leakcheck.io |
 | **Snusbase** | Recent breaches | https://snusbase.com |
 | **Hudson Rock** | Infostealer intel | https://www.hudsonrock.com |
+| **Official Immigration Domains Allowlist** | 290-hostname official government domain allowlist (32 countries, JSON, CC-BY-4.0) for immigration-portal phishing verification | https://github.com/runwhere-org/official-immigration-sources |
 
 ### 33.3 IP & Domain Reputation
 | Feed | Type | URL |
