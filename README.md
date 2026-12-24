@@ -1863,6 +1863,7 @@ cd osint-agent-skills
 | Snowflake | https://snowflake.torproject.org | WebRTC pluggable transport |
 | obfs4 bridges | https://bridges.torproject.org | Anti-censorship Tor bridges |
 | anon.li | https://anon.li | Email aliases that forward to your real inbox, so each research account can use its own address. |
+| VPN Leak Guard | https://chromewebstore.google.com/detail/dlpikagegmmcphbaalmcedldgpnononn?utm_source=osint-bible | Chrome extension to check, once the VPN is up, the public IP, the addresses WebRTC exposes and (optional) the DNS resolvers. Can switch Chrome's WebRTC policy to `disable_non_proxied_udp`. No content scripts. Free test, paid Pro alerts. |
 
 ---
 
