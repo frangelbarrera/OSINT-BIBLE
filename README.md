@@ -564,6 +564,7 @@ python3 gitgot.py -q "ORGNAME"
 4. **Exolyt** - Link: [exolyt](https://exolyt.com/) - Description: The best tool for TikTok analytics & insights.
 5. **TKMetrics** - Link: [TKMetrics](https://tkmetrics.com/) - Description: TikTok creator analytics from public profiles: free stats reports with followers, engagement rate and plays for the creators it has analysed, follower and video counts for other creators in its database (the search asks for an email), and an influencer finder ranked by typical views on recent videos (filters and CSV export are paid).
 6. **AI Comment Exporter** - Link: [AI Comment Exporter](https://aicommentexporter.com/tiktok-comment-exporter/) - Description: Paste a public TikTok video link to read, search and filter comments; the current free allowance and export formats are subject to change.
+7. **Unduhku** - Link: [Unduhku](https://unduhku.com/) - Description: Free browser-based TikTok downloader (Indonesian UI) supporting standard and short links (vt.tiktok.com, vm.tiktok.com, tiktok.com/t) to extract watermark-free MP4 videos, lossless muted MP4 videos, MP3/M4A audio, and Photo Mode JPG/ZIP slides without login or daily limits.
 
 ---
 
