@@ -547,6 +547,7 @@ python3 gitgot.py -q "ORGNAME"
 1. **OnlyFans Finder** - Link: [The Favourite OnlyFans search](https://onlyfansfinder.co/) - Description: The tools allow easy searching via advanced filtering capabilities and sorting functionality, making it easy to access desired material.
 2. **OnlyFam** - Link: [OnlyFam](https://onlyfam.com) - Description: Public-profile search service; availability and coverage may change.
 3. **OnlyFinder** - Link: [OnlyFinder](https://onlyfinder.com/) - Description: OnlyFans Search Engine - OnlyFans Account Finder.
+- **The Only Searcher** - Link: [The Only Searcher](https://www.theonlysearcher.com/) - Description: Independent OnlyFans creator search engine and directory (290,000+ indexed profiles, tags, and `/near-me` location search).
 4. **OnlySearch** - Link: [OnlySearch](https://onlysearch.co/) - Description: Find OnlyFans profiles by searching for key words.
 5. **Sotugas** - Link: [SóTugas](https://sotugas.com/) - Description: Encontra Contas do OnlyFans Portugal 🇵🇹.
 6. **Fansmetrics** - Link: [Fansmetrics](https://fansmetrics.com/) - Description: Use this OnlyFans Finder to search in 3,000,000 OnlyFans Accounts.
