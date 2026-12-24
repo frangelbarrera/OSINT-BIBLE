@@ -1099,6 +1099,7 @@ h8mail -t targets.txt -bc local_breach_folder/ --power-all
 | **BlockCypher** | Multi-chain API | https://www.blockcypher.com | Free API |
 | **SoChain** | Bitcoin, Litecoin, Dogecoin, Zcash | https://sochain.com | Explorer and public API examples; access, limits and key requirements may vary |
 | **Wallet Explorer** | Bitcoin | https://www.walletexplorer.com | Wallet analysis |
+| **FreezeRadar** | USDT, USDC, PAXG on multiple chains | https://freezeradar.com | Checks whether an address is on an issuer blacklist (frozen) and screens it for sanctions exposure |
 
 **Investigation methodology:**
 ```
