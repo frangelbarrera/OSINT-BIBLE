@@ -1099,7 +1099,7 @@ h8mail -t targets.txt -bc local_breach_folder/ --power-all
 | **BlockCypher** | Multi-chain API | https://www.blockcypher.com | Free API |
 | **SoChain** | Bitcoin, Litecoin, Dogecoin, Zcash | https://sochain.com | Explorer and public API examples; access, limits and key requirements may vary |
 | **Wallet Explorer** | Bitcoin | https://www.walletexplorer.com | Wallet analysis |
-| **Blocklattice** | Nano (XNO) | https://blocklattice.io | Explorer with known-account labels; shows receivable (not yet pocketed) funds |
+| **Nanexplorer** | Nano (XNO) | https://nanexplorer.com/nano | Explorer showing balance, history, representative and receivable (not yet pocketed) funds |
 
 **Investigation methodology:**
 ```
