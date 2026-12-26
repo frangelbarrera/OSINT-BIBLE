@@ -1582,6 +1582,7 @@ site:*.*.target.com
 | **Binary Defense** | Banlist | https://www.binarydefense.com/banlist.txt |
 | **IPsum** | Curated IPs | https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt |
 | **Whatoblock** | Honeypot-observed source IPs, threat intelligence & blocklists; observations do not establish identity or intent | https://whatoblock.com |
+| **Vetter** | Attacker IPs from first-party infrastructure and decoy sensors, rebuilt hourly | https://vetter.sh |
 
 ### 33.4 CTI Platforms (ingest & correlate)
 | Platform | Type | URL |
