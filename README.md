@@ -1039,6 +1039,7 @@ status: draft # draft | reviewed | delivered
 |---|---|---|
 | **Phoneinfoga** | Investigation framework | https://github.com/sundowndev/phoneinfoga |
 | **Truecaller** | Call identifier | https://www.truecaller.com |
+| **WhoseNo** | User-submitted spam and scam reports for phone numbers, 27 countries | https://www.whoseno.com |
 | **Infobel** | International search | https://www.infobel.com |
 | **Numverify** | Validation API | https://numverify.com |
 
