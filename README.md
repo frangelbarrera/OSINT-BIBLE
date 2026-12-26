@@ -668,6 +668,7 @@ exiftool -all= foto_sanitizada.jpg
 | GeoConfirmed | https://geoconfirmed.org | Collaborative geolocation |
 | Video Reverse Search | https://videoreversesearch.com/ | Search selected video frames for matching public pages; compare platform dates as leads, not proof of origin |
 | GetYouTubeTranscript | https://getyoutubetranscript.com | YouTube captions as timestamped text in available caption languages, to search what was said and cite the relevant timestamp; reads existing captions only |
+| TranscriptFetch | https://transcriptfetch.com | Timestamped transcripts of YouTube, TikTok and Instagram videos, to search what was said and cite the second; uses existing captions first and transcribes the audio when a video has none; needs an account (50 free credits at sign-up, then paid) |
 
 #### 6.4.4 Real Case — Bellingcat Bucha 2022
 
