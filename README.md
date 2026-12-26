@@ -31,7 +31,7 @@ This repository is dedicated to the responsible and ethical practice of Open-Sou
 
 > **Other projects by the maintainer**
 > - **[OSINT Agent Skills](https://github.com/frangelbarrera/osint-agent-skills):** Turn any AI agent into a senior OSINT analyst with expert methodologies, investigative playbooks, pivot techniques, and evidence-based reporting.
-> - **[HACK THE MIRROR](https://github.com/frangelbarrera/HACK-THE-MIRROR):** A defensive MCP for discovering vulnerabilities across **Windows, Linux, macOS, Android, iOS, IoT, corporate networks and industrial/OT systems**. Leverages live access to **380,000+ NVD CVE records**, enriched with **CISA KEV and FIRST EPSS**, for evidence-based, source-cited vulnerability assessment. **Expanding coverage · Alpha.**
+> - **[Cyber Defense Skills](https://github.com/frangelbarrera/Cyber-Defense-Skills):** Operator-governed cybersecurity assessment for authorized IT, cloud, IoT, and OT/ICS environments, combining evidence-based discovery, threat intelligence, and policy-enforced AI/MCP workflows. **Alpha.**
 
 
 ---
