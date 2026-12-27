@@ -1098,6 +1098,7 @@ h8mail -t targets.txt -bc local_breach_folder/ --power-all
 | **Blockchain.info** | Bitcoin | https://www.blockchain.com/explorer | Classic explorer |
 | **BlockCypher** | Multi-chain API | https://www.blockcypher.com | Free API |
 | **SoChain** | Bitcoin, Litecoin, Dogecoin, Zcash | https://sochain.com | Explorer and public API examples; access, limits and key requirements may vary |
+| **ZecBlock** | Zcash | https://zecblock.com | Explorer, keyless public REST API (api.zecblock.com/v1) and MCP server |
 | **Wallet Explorer** | Bitcoin | https://www.walletexplorer.com | Wallet analysis |
 
 **Investigation methodology:**
