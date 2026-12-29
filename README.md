@@ -1032,6 +1032,7 @@ status: draft # draft | reviewed | delivered
 | **EmailHippo** | Email verification | https://tools.emailhippo.com |
 | **Hunter.io** | Find corporate emails | https://hunter.io |
 | **Opsis** | Find accounts linked to an email, username or domain (paid) | https://useopsis.com |
+| **OSINT.SX** | Find accounts linked to an email, phone number or username (paid) | https://osint.sx |
 
 #### **📱 Phone OSINT Tools**
 
