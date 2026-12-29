@@ -1533,6 +1533,7 @@ site:*.*.target.com
 | **china-usci** | Offline JavaScript/CLI format and checksum checks for mainland China's 18-character USCI (MIT-licensed package); passing does not prove correct transcription, registration, creditworthiness, ownership, or payment safety. | [Source](https://github.com/zbl1998-sdjn/china-usci) · [Related browser checker](https://currawongweb.com/verify/china-usci-checker/) |
 | **Datacircle** | Benchmarks GTM APIs and publishes downloadable plan data; JSON and CSV datasets are available without an API key | https://datacircle.dev |
 | **Bloomberg** | Financial data | https://www.bloomberg.com |
+| **Airscale** | Company research and finding professional email addresses and phone numbers | https://airscale.io
 
 ---
 
