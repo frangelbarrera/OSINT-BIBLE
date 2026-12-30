@@ -695,6 +695,7 @@ Following the withdrawal of Russian troops from Bucha (Ukraine) in March 2022, i
 | Certificates | CRT.sh | `curl https://crt.sh/?q=%25.target.com&output=json` |
 | Email DNS & SPF/DKIM/DMARC/DNSBL | [InboxShield](https://inbox.shipbastion.com) | `curl -fsSL "https://inbox.shipbastion.com/api/free-audit?domain=target.com"` |
 | Newly registered keyword-matching domains | [NetAPI](https://netapi.com/) | `curl "https://netapi.com/api-json/?method=search-new&q=target&days=7"` — validate results manually |
+| Newly registered domains, reverse NS lookup, subdomains | [DomainKits](https://domainkits.com/search/nrds) | Newly registered domains by keyword or TLD, or browse them all, with filters for date, length, nameserver, MX and more: 60 days of data across major TLDs, updated every 15 minutes. Reverse nameserver (NS) lookup, updated daily, and subdomain finder |
 | Historical DNS | [SecurityTrails](https://securitytrails.com) | Historical DNS service; current access limits vary |
 | Tech stack | [StackScan](https://www.stackscan.com) | Reverse lookup by technology; current coverage varies |
 | Tech stack | [looot-techstack](https://github.com/loootai/looot-techstack) | Self-hosted (MIT), reverse lookup by technology; paid looot API may be available |
