@@ -1,4 +1,4 @@
-# 🕵️‍♂️ OSINT Bible 2026
+# 🕵️‍♂️ OSINT Bible 2027
 > Compilation, procedures, tools and ethics for open source research
 [Link audit](audit/latest.md)
 [Command-line utilities](scripts/README.md) · [Link audit details](audit/latest.md)
@@ -29,10 +29,10 @@ This repository is dedicated to the responsible and ethical practice of Open-Sou
 ### 2026 Expansion
 [36. Financial OSINT](#36-financial-osint) | [37. Investigator OPSEC & Sock Puppets](#37-investigator-opsec--sock-puppets) | [38. Cloud Storage OSINT](#38-cloud-storage-osint) | [39. Mobile App OSINT](#39-mobile-app-osint) | [40. Decentralized Social OSINT](#40-decentralized-social-osint) | [41. Counter-OSINT Self-Audit](#41-counter-osint-self-audit) | [42. Discord & Telegram OSINT 2026](#42-discord--telegram-osint-2026) | [43. Satellite OSINT 2026](#43-satellite-osint-2026) | [44. C2PA + SynthID + Deepfake Detection 2026](#44-c2pa--synthid--deepfake-detection-2026) | [45. Professional Templates & Deliverables](#45-professional-templates--deliverables) | [46. Regional OSINT](#46-regional-osint) | [47. Corporate OSINT Tradecraft](#47-corporate-osint-tradecraft) | [Appendix B. Structured Analytic Techniques](#appendix-b-structured-analytic-techniques-sats)
 
+> [!TIP]
 > **Other projects by the maintainer**
+> - **[Cyber Defense Skills](https://github.com/frangelbarrera/Cyber-Defense-Skills):** Inspired by the new wave of autonomous security agents, built for the defensive side. It gives your AI the checks a defender runs: known vulnerabilities, open ports, file hashes, and collected logs.
 > - **[OSINT Agent Skills](https://github.com/frangelbarrera/osint-agent-skills):** Turn any AI agent into a senior OSINT analyst with expert methodologies, investigative playbooks, pivot techniques, and evidence-based reporting.
-> - **[Cyber Defense Skills](https://github.com/frangelbarrera/Cyber-Defense-Skills):** Operator-governed cybersecurity assessment for authorized IT, cloud, IoT, and OT/ICS environments, combining evidence-based discovery, threat intelligence, and policy-enforced AI/MCP workflows. **Alpha.**
-
 
 ---
 
