@@ -1672,6 +1672,7 @@ port:4840                  # OPC UA
 | **Brave Search MCP** | Brave Search | https://github.com/brave/brave-search-mcp-server |
 | **Fetch MCP** | Web fetcher | https://github.com/modelcontextprotocol/servers/blob/main/src/fetch |
 | **SQLite MCP** | Local DB | https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite |
+| **vimplement MCP Toolkit** | SEC EDGAR, CISA KEV/NVD, OFAC SDN, SAM.gov, EU TED, Federal Register, OpenFDA & Norway Brreg (zero-auth remote MCP + MIT stdio servers) | https://github.com/bergvictor/vimplement-mcp-toolkit |
 
 ### 35.3 Agent Frameworks for OSINT Orchestration
 | Framework | Language | URL | Highlight |
