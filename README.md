@@ -1093,6 +1093,7 @@ h8mail -t targets.txt -bc local_breach_folder/ --power-all
 | **Chainalysis Reactor** | Multi-chain | https://www.chainalysis.com | Forensic analysis professional |
 | **Elliptic** | Bitcoin, Ethereum | https://www.elliptic.co | Money laundering detection |
 | **Arkham Intelligence** | Multi-chain | https://info.arkm.com/ | Entity mapping with AI |
+| **Open Blockchain AML** | Multi-chain | https://github.com/randomfish-svg/Open-Blockchain-AML | Check an address against sanctions lists and inspect its direct senders and recipients |
 | **Glassnode** | On-chain analytics | https://glassnode.com | Advanced metrics |
 | **Etherscan** | Ethereum | https://etherscan.io | Main explorer |
 | **Blockchain.info** | Bitcoin | https://www.blockchain.com/explorer | Classic explorer |
