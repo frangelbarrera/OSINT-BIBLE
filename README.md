@@ -698,7 +698,7 @@ Following the withdrawal of Russian troops from Bucha (Ukraine) in March 2022, i
 | Historical DNS | [SecurityTrails](https://securitytrails.com) | Historical DNS service; current access limits vary |
 | Tech stack | [StackScan](https://www.stackscan.com) | Reverse lookup by technology; current coverage varies |
 | Tech stack | [looot-techstack](https://github.com/loootai/looot-techstack) | Self-hosted (MIT), reverse lookup by technology; paid looot API may be available |
-| Domain, tech stack & security intelligence | [Sumlator](https://sumlator.com) | `curl -fsSL "https://sumlator.com/api/v1/domain/target.com"` — free zero-auth API, CLI & 20-tool MCP server (19.3M+ sites, 7,119+ technologies, DNS/TLS/DMARC & 126.1M backlinks) |
+| Domain, tech stack & security intelligence | [Sumlator](https://sumlator.com) | `curl -fsSL "https://sumlator.com/api/v1/domain/target.com"` — free zero-auth API, CLI & 20-tool MCP server (19.3M+ sites, 50,000++ technologies, DNS/TLS/DMARC & 126.1M backlinks) |
 | Neighbor IPs | [BGP.he](https://bgp.he.net) | CIDR |
 | Reputation | [VirusTotal](https://virustotal.com) | `vt ip_info <ip>` |
 | Quick scan | [Nmap-online](https://nmap.online) | no VPN |
